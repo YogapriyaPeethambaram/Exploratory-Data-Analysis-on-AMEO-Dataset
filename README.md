@@ -1,16 +1,28 @@
-Step - 1 - Introduction -> Give a detailed data description and objective
-Step - 2 - Import the data and display the head, shape and description of the data.
-Step - 3 - Univariate Analysis -> PDF, Histograms, Boxplots, Countplots, etc..
-Find the outliers in each numerical column
-Understand the probability and frequency distribution of each numerical column
-Understand the frequency distribution of each categorical Variable/Column
-Mention observations after each plot.
-Step - 4 - Bivariate Analysis
-Discover the relationships between numerical columns using Scatter plots, hexbin plots, pair plots, etc..
-Identify the patterns between categorical and numerical columns using swarmplot, boxplot, barplot, etc..
-Identify relationships between categorical and categorical columns using stacked bar plots.
-Mention observations after each plot.
-Step - 5 - Research Questions
-Times of India article dated Jan 18, 2019 states that “After doing your Computer Science Engineering if you take up jobs as a Programming Analyst, Software Engineer, Hardware Engineer and Associate Engineer you can earn up to 2.5-3 lakhs as a fresh graduate.” Test this claim with the data given to you.
-Is there a relationship between gender and specialization? (i.e. Does the preference of Specialisation depend on the Gender?)
-Step - 6 - Conclusion
+# Exploratory Data Analysis: AMEO Employment Outcomes
+
+An analysis of the Aspiring Minds Employment Outcome (AMEO) dataset of engineering graduates, looking at salary and the factors related to it.
+
+## Data
+
+3,998 records and 39 columns, including salary, job title, location, academic scores and cognitive, technical and personality scores.
+
+## What the analysis covers
+
+- Data cleaning: date conversion, data types, an `Age` column and invalid job titles
+- Univariate analysis: distributions, count plots and box plots for outliers
+- Bivariate analysis: salary against gender, age and college GPA
+- Chi-square test of gender against specialization
+
+## Key result
+
+Gender and specialization are associated (chi-square = 104.47, 45 degrees of freedom, p ≈ 1.25e-06). Many specializations have very few students, so treat this result as approximate.
+
+## Tools
+
+Python, pandas, NumPy, Matplotlib, Seaborn, SciPy
+
+## Files
+
+- `Exploratory Data Analysis on AMEO Dataset.ipynb`: the analysis
+- `data.csv`: the dataset
+- `Exploratory Data Analysis on AMEO Dataset - Report.pdf`: the report
